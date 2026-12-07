@@ -43,7 +43,7 @@ This repository is intended to:
 ## Live Site
 
 The deployed portfolio will be available at:
-`https://pbeasleywv.github.io/intermediate-web-design/`
+https://github.com/pbeasleywv/intermediate-web-design
 
 ---
 
