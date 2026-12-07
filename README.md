@@ -1,50 +1,22 @@
-# Intermediate Web Design – Course Portfolio
-
-Welcome to my course portfolio for **Intermediate Web Design**. I'll use this repository for the rest of the course to store, organize, and track all of my web design work. It also serves as a professional portfolio of my skills and growth as a web designer.
-
-## Purpose
-
-This repository is intended to:
-
-- **Showcase my work.** It collects my assignments, exercises, and projects in one professional location.
-- **Track my progress.** The commit history shows how my skills and projects develop over time.
-- **Build version control skills.** I'll practice Git and GitHub workflows such as committing, pushing, and managing files.
-- **Prepare for deployment.** It gives me a base for publishing and hosting live websites with tools like GitHub Pages.
-
-## Skills and Technologies
-
-- HTML5 (semantic structure and accessibility)
-- CSS3 (layouts, Flexbox, Grid, and styling)
-- Responsive and mobile-first design
-- JavaScript basics and interactivity
-- Web design principles (typography, color, layout, and usability)
-- Git and GitHub version control
-- Website deployment and hosting
-
-## Repository Structure
-
-```
-/
-├── assignments/     # Weekly assignments and exercises
-├── projects/        # Larger course projects
-├── images/          # Shared images and media assets
-├── css/             # Shared stylesheets
-├── js/              # Shared scripts
-└── index.html       # Portfolio home page
-```
-
-## About Me
+# Intermediate Web Design
 
 **Name:** Paula Beasley
-**Course:** Intermediate Web Design
-**Term:** Fall 206
-**Instructor:** Dr. Jason Spencer
+**Course:** CSCT 230 – Intermediate Web Design
 
-## Live Site
+This repository holds my HTML and CSS projects from CSCT 230. Each week's assignment is in its own folder. I also use this repository to practice version control with Git and GitHub as my projects grow.
 
-The deployed portfolio will be available at:
-https://github.com/pbeasleywv/intermediate-web-design
+## What I've Learned
 
----
+- **Commits** save a snapshot of my project, so I can see exactly what changed and when.
+- A good commit message explains what changed, which makes the history easy to follow.
+- GitHub keeps every earlier version of my files, so I can go back if something breaks.
+- README files are written in Markdown, which uses simple symbols for headings, lists, and links.
 
-*This repository is maintained as part of my coursework and will continue to grow throughout the course.*
+## Projects
+
+- [Week 1 Project](week-1-project/)
+- [Week 2 Project](week-2-project/)
+- [Week 3 Project](week-3-project/)
+- [Week 4 Project](week-4-project/)
+
+Learn more about GitHub at [GitHub Docs](https://docs.github.com).
