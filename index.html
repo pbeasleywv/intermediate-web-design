@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Inkwell & Co. | Stationery for Curious Minds</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Karla:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="site-header">
+    <div class="header-top">
+      <a href="#" class="logo">
+        <img src="images/logo.png" alt="Inkwell & Co. logo" class="logo-mark">
+        <span class="logo-text">Inkwell &amp; Co.</span>
+      </a>
+
+      <!-- Hamburger button, hidden on desktop, shown on mobile (extra credit) -->
+      <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <div class="header-actions">
+        <a href="#" class="account-link">Login</a>
+        <span class="divider">/</span>
+        <a href="#" class="account-link">Register</a>
+        <div class="social-links" aria-label="Social media links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Pinterest">PN</a>
+          <a href="#" aria-label="TikTok">TT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="header-hero">
+      <h1>Tools for thinking on paper.</h1>
+      <p>Notebooks, pens, and desk goods for people who still like to write things down.</p>
+    </div>
+  </header>
+
+  <!-- ============ NAVIGATION ============ -->
+  <nav class="site-nav" id="primary-nav">
+    <ul>
+      <li><a href="#notebooks">Notebooks</a></li>
+      <li><a href="#writing">Writing Tools</a></li>
+      <li><a href="#organization">Desk &amp; Organization</a></li>
+      <li><a href="#art">Art Supplies</a></li>
+      <li><a href="#gifts">Gift Sets</a></li>
+      <li><a href="#sale">Sale</a></li>
+    </ul>
+  </nav>
+
+  <!-- ============ PRODUCTS SECTION ============ -->
+  <main>
+    <section class="products" id="products">
+      <div class="section-heading">
+        <h2>Best Sellers</h2>
+        <p>A few things that keep leaving the shelves.</p>
+      </div>
+
+      <div class="product-grid">
+
+        <!-- Product 1 -->
+        <article class="product-card">
+          <img src="images/notebook.png" alt="Stitched cream notebook with a mustard spine" class="product-image">
+          <div class="product-info">
+            <h3 class="product-name">Fieldstone Notebook</h3>
+            <p class="product-price">$14.00</p>
+            <p class="product-desc">120 pages of dot-grid paper in a stitched cotton cover. Lies flat, holds up to a semester of notes.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 2 -->
+        <article class="product-card">
+          <img src="images/fountain-pen.png" alt="Two-pen fountain pen set in ink black and rust" class="product-image">
+          <div class="product-info">
+            <h3 class="product-name">Two-Pen Ink Set</h3>
+            <p class="product-price">$28.00</p>
+            <p class="product-desc">A fine and a medium nib, both refillable. Comes with two cartridges of house-blend ink.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 3 -->
+        <article class="product-card">
+          <img src="images/pencil-case.png" alt="Rounded canvas pencil case with five colored pencils" class="product-image">
+          <div class="product-info">
+            <h3 class="product-name">Rolltop Pencil Case</h3>
+            <p class="product-price">$16.50</p>
+            <p class="product-desc">Waxed canvas with a brass zipper. Fits pens, pencils, and a small ruler without bulging.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 4 -->
+        <article class="product-card">
+          <img src="images/sticky-notes.png" alt="Stack of three colorful sticky note pads" class="product-image">
+          <div class="product-info">
+            <h3 class="product-name">Marginalia Sticky Set</h3>
+            <p class="product-price">$9.00</p>
+            <p class="product-desc">Three pads of tear-resistant sticky notes, sized for margins and tab-flagging.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 5 -->
+        <article class="product-card">
+          <img src="images/desk-organizer.png" alt="Wooden desk organizer with four compartments" class="product-image">
+          <div class="product-info">
+            <h3 class="product-name">Oak Desk Caddy</h3>
+            <p class="product-price">$32.00</p>
+            <p class="product-desc">Four compartments for pens, clips, and cards, cut from solid oak with a soft-felt base.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+        <!-- Product 6 -->
+        <article class="product-card">
+          <img src="images/watercolor-set.png" alt="Set of eight watercolor paint pans" class="product-image">
+          <div class="product-info">
+            <h3 class="product-name">Eight-Pan Watercolor Kit</h3>
+            <p class="product-price">$22.00</p>
+            <p class="product-desc">Eight half-pans of artist-grade pigment in a tin, with a fold-out mixing palette.</p>
+            <button class="add-to-cart" type="button">Add to Cart</button>
+          </div>
+        </article>
+
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="footer-grid">
+      <div class="footer-block">
+        <h4>Inkwell &amp; Co.</h4>
+        <p>&copy; 2026 Inkwell &amp; Co. All rights reserved.</p>
+      </div>
+
+      <div class="footer-block">
+        <h4>Policies</h4>
+        <ul>
+          <li><a href="#privacy">Privacy Policy</a></li>
+          <li><a href="#terms">Terms of Service</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-block">
+        <h4>Contact</h4>
+        <address>
+          123 Paper Lane, Charleston, WV 25301<br>
+          hello@inkwellandco.example<br>
+          (304) 555-0142
+        </address>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
