@@ -1,0 +1,388 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Broughton Adventures multimedia showcase: guided group travel from Charleston, WV.">
+  <title>Broughton Adventures | Multimedia Showcase</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ===== HEADER / NAVIGATION ===== -->
+  <header class="site-header">
+    <div class="brand">
+      <!-- Image element (in addition to canvas content) -->
+      <img src="images/logo.svg" alt="Broughton Adventures compass logo" class="logo" width="56" height="56">
+      <div>
+        <h1>Broughton Adventures</h1>
+        <p class="tagline">Big Adventures. Little Cost.</p>
+      </div>
+    </div>
+    <nav aria-label="Main navigation">
+      <ul>
+        <li><a href="#about">About</a></li>
+        <li><a href="#banner">Banner</a></li>
+        <li><a href="#video">Video</a></li>
+        <li><a href="#audio">Audio</a></li>
+        <li><a href="#trips">Trips</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- ===== INTRODUCTION ===== -->
+    <section id="about" class="section intro">
+      <div class="intro-text">
+        <h2>Travel the world with guides who come along</h2>
+        <p>
+          Broughton Adventures is a group tour company based in Charleston, West Virginia.
+          Experienced guides travel with every group, and each trip is turnkey: round-trip
+          airfare from most major U.S. airports, hotels, and tours are all included in one price.
+          From the Galápagos to the summit of Kilimanjaro, the goal is simple:
+          big adventures at a little cost.
+        </p>
+        <p>
+          This page showcases the company through HTML5 multimedia: a canvas banner,
+          trip videos from Cuba and Dubai, and an audio clip.
+        </p>
+        <a class="button" href="#trips">See upcoming trips</a>
+      </div>
+      <figure class="intro-figure">
+        <!-- Image element: decorative mountain illustration -->
+        <img src="images/mountains.svg" alt="Illustration of snowy mountain peaks at sunrise" width="480" height="320">
+        <figcaption>Every trip is led by an experienced guide.</figcaption>
+      </figure>
+    </section>
+
+    <!-- ===== CANVAS SECTION: THEMED BANNER ===== -->
+    <section id="banner" class="section">
+      <h2>Adventure Banner</h2>
+      <p class="section-note">
+        Drawn entirely with the canvas API: a gradient sky, mountain and sun shapes, and styled text.
+        Click the buttons to change the time of day, and move your mouse over the banner to fly the plane.
+      </p>
+
+      <!-- CANVAS ELEMENT: banner graphic (shapes + gradients + text) -->
+      <div class="canvas-wrap">
+        <canvas id="bannerCanvas" width="1000" height="400">
+          Your browser does not support the canvas element.
+        </canvas>
+      </div>
+
+      <!-- Interactive canvas controls (extra credit) -->
+      <div class="canvas-controls" role="group" aria-label="Banner time of day">
+        <button type="button" class="chip active" data-mode="day">Day</button>
+        <button type="button" class="chip" data-mode="sunset">Sunset</button>
+        <button type="button" class="chip" data-mode="night">Night</button>
+      </div>
+    </section>
+
+    <!-- ===== VIDEO SECTION ===== -->
+    <section id="video" class="section">
+      <h2>Trip Videos</h2>
+      <p class="section-note">Moments from past Broughton Adventures trips to Cuba and Dubai.</p>
+
+      <div class="video-grid">
+        <!-- VIDEO ELEMENT 1: Cuba (vertical clip) with visible controls -->
+        <figure class="media-card video-card">
+          <video controls playsinline preload="metadata" poster="images/cuba-poster.jpg" width="720" height="1280">
+            <source src="video/cuba.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <figcaption>
+            <h3>Havana, Cuba</h3>
+            <p>Turquoise swimming holes, fresh coconuts, the Viñales valley, and classic cars in Old Havana.</p>
+          </figcaption>
+        </figure>
+
+        <!-- VIDEO ELEMENT 2: Dubai (square clip) with visible controls -->
+        <figure class="media-card video-card">
+          <video controls playsinline preload="metadata" poster="images/dubai-poster.jpg" width="960" height="960">
+            <source src="video/dubai.mp4" type="video/mp4">
+            Your browser does not support the video tag.
+          </video>
+          <figcaption>
+            <h3>Dubai, UAE</h3>
+            <p>Luxury hotels, a camel ride across the desert dunes, and the city lights at night.</p>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ===== AUDIO SECTION ===== -->
+    <section id="audio" class="section">
+      <!-- AUDIO ELEMENT: HTML5 audio player with visible controls -->
+      <article class="media-card audio-card">
+        <img src="images/soundwave.svg" alt="" class="audio-art" width="400" height="120">
+        <div>
+          <h2>Listen In: Ocean Waves</h2>
+          <p>The sound of Caribbean waves. Press play while you browse the trips.</p>
+          <audio controls preload="metadata">
+            <source src="audio/ocean-waves.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+          </audio>
+        </div>
+      </article>
+    </section>
+
+    <!-- ===== TRIPS SECTION ===== -->
+    <section id="trips" class="section">
+      <h2>Upcoming Trips</h2>
+      <p class="section-note">Prices include round-trip airfare from most major U.S. airports, hotels, and all tours.</p>
+      <div class="trip-grid">
+        <article class="trip">
+          <h3>Ecuador &amp; Galápagos</h3>
+          <p class="dates">Feb 1–10, 2027 · 10 days</p>
+          <p>Led by WV biologist Kim Smith.</p>
+          <p class="price">$5,200</p>
+        </article>
+        <article class="trip">
+          <h3>Alaska</h3>
+          <p class="dates">June 1–10, 2027 · 10 days</p>
+          <p>Glaciers, wildlife, and wide-open wilderness.</p>
+          <p class="price">$5,800</p>
+        </article>
+        <article class="trip">
+          <h3>Santorini &amp; Athens</h3>
+          <p class="dates">June 1–8, 2027 · 8 days</p>
+          <p>Island sunsets and ancient history.</p>
+          <p class="price">$5,200</p>
+        </article>
+        <article class="trip">
+          <h3>Italy</h3>
+          <p class="dates">July 1–10, 2027 · 10 days</p>
+          <p>Art, food, and centuries of culture.</p>
+          <p class="price">$5,500</p>
+        </article>
+        <article class="trip">
+          <h3>Norway</h3>
+          <p class="dates">July 10–20, 2027 · 11 days</p>
+          <p>Fjords, mountains, and a staged payment plan.</p>
+          <p class="price">$5,250</p>
+        </article>
+        <article class="trip">
+          <h3>Mt. Kilimanjaro</h3>
+          <p class="dates">July 14–26, 2027 · 13 days</p>
+          <p>Climb Africa's highest peak in Tanzania.</p>
+          <p class="price">$5,980</p>
+        </article>
+        <article class="trip">
+          <h3>Whistler Mountain Bike</h3>
+          <p class="dates">Aug 10–18, 2027 · 9 days</p>
+          <p>Ride world-famous trails in British Columbia.</p>
+          <p class="price">$6,000</p>
+        </article>
+        <article class="trip">
+          <h3>El Camino de Santiago</h3>
+          <p class="dates">Sept 1–10, 2027 · 10 days</p>
+          <p>Walk the historic pilgrimage route in Spain.</p>
+          <p class="price">$5,500</p>
+        </article>
+        <article class="trip">
+          <h3>Peru</h3>
+          <p class="dates">Sept 9–17, 2027 · 9 days</p>
+          <p>Machu Picchu and the Sacred Valley.</p>
+          <p class="price">$5,000</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- ===== CONTACT SECTION ===== -->
+    <section id="contact" class="section contact">
+      <h2>Plan Your Adventure</h2>
+      <p>Custom trips are available for groups of four or more.</p>
+      <ul class="contact-list">
+        <li><strong>Call or text:</strong> <a href="tel:+13049517145">304-951-7145</a></li>
+        <li><strong>Email:</strong> <a href="mailto:broughtonadventures@gmail.com">broughtonadventures@gmail.com</a></li>
+        <li><strong>Website:</strong> <a href="https://www.broughtonadventures.com" target="_blank" rel="noopener">broughtonadventures.com</a></li>
+      </ul>
+    </section>
+
+  </main>
+
+  <!-- ===== FOOTER ===== -->
+  <footer class="site-footer">
+    <p>Created by <strong>Paula Beasley</strong> · CSCT 230 Intermediate Web Design · Week 4 Multimedia Showcase</p>
+    <p class="small">School project. Trip details from broughtonadventures.com.</p>
+  </footer>
+
+  <!-- ===== CANVAS SCRIPT ===== -->
+  <script>
+    // ---------- CANVAS SETUP ----------
+    const canvas = document.getElementById('bannerCanvas');
+    const ctx = canvas.getContext('2d');
+    const W = canvas.width;
+    const H = canvas.height;
+
+    // Color themes for the interactive time-of-day buttons
+    const themes = {
+      day:    { skyTop: '#2b7bd6', skyBottom: '#bfe6ff', sun: '#ffd84d', far: '#5b7f9e', near: '#2f4f3a', text: '#ffffff', stars: false },
+      sunset: { skyTop: '#3a1c5c', skyBottom: '#ff9a4d', sun: '#ff5e3a', far: '#6b3f63', near: '#2a1f33', text: '#fff4e0', stars: false },
+      night:  { skyTop: '#05081a', skyBottom: '#1f3a66', sun: '#f2f2e6', far: '#1c2a45', near: '#0b1322', text: '#e8f0ff', stars: true }
+    };
+    let mode = 'day';
+    let planeX = 120, planeY = 90;       // plane position (follows the mouse)
+    let targetX = planeX, targetY = planeY;
+
+    // Fixed star positions so they don't flicker between frames
+    const stars = Array.from({ length: 70 }, () => ({
+      x: Math.random() * W, y: Math.random() * H * 0.55, r: Math.random() * 1.6 + 0.4
+    }));
+
+    // ---------- CANVAS GRADIENT: sky ----------
+    function drawSky(t) {
+      const sky = ctx.createLinearGradient(0, 0, 0, H);
+      sky.addColorStop(0, t.skyTop);
+      sky.addColorStop(1, t.skyBottom);
+      ctx.fillStyle = sky;
+      ctx.fillRect(0, 0, W, H);
+
+      if (t.stars) {
+        ctx.fillStyle = 'rgba(255,255,255,0.85)';
+        stars.forEach(s => { ctx.beginPath(); ctx.arc(s.x, s.y, s.r, 0, Math.PI * 2); ctx.fill(); });
+      }
+    }
+
+    // ---------- CANVAS SHAPE + RADIAL GRADIENT: sun / moon ----------
+    function drawSun(t) {
+      const cx = 790, cy = mode === 'sunset' ? 250 : 95, r = 48;
+      const glow = ctx.createRadialGradient(cx, cy, r * 0.3, cx, cy, r * 2.6);
+      glow.addColorStop(0, t.sun);
+      glow.addColorStop(1, 'rgba(255,255,255,0)');
+      ctx.fillStyle = glow;
+      ctx.beginPath(); ctx.arc(cx, cy, r * 2.6, 0, Math.PI * 2); ctx.fill();
+
+      ctx.fillStyle = t.sun;
+      ctx.beginPath(); ctx.arc(cx, cy, r, 0, Math.PI * 2); ctx.fill();
+    }
+
+    // ---------- CANVAS SHAPES: mountain ranges (custom paths) ----------
+    function drawMountains(color, baseY, peaks) {
+      ctx.fillStyle = color;
+      ctx.beginPath();
+      ctx.moveTo(0, H);
+      ctx.lineTo(0, baseY);
+      peaks.forEach(([x, y]) => ctx.lineTo(x, y));
+      ctx.lineTo(W, baseY);
+      ctx.lineTo(W, H);
+      ctx.closePath();
+      ctx.fill();
+    }
+
+    // Snow caps on the tallest far peaks
+    function drawSnow() {
+      ctx.fillStyle = 'rgba(255,255,255,0.9)';
+      [[300, 150, 40], [620, 130, 46]].forEach(([x, y, w]) => {
+        ctx.beginPath();
+        ctx.moveTo(x, y);
+        ctx.lineTo(x + w / 2, y + w * 0.55);
+        ctx.lineTo(x + w / 6, y + w * 0.42);
+        ctx.lineTo(x, y + w * 0.6);
+        ctx.lineTo(x - w / 6, y + w * 0.42);
+        ctx.lineTo(x - w / 2, y + w * 0.55);
+        ctx.closePath();
+        ctx.fill();
+      });
+    }
+
+    // ---------- CANVAS SHAPE: airplane ----------
+    function drawPlane(x, y) {
+      ctx.save();
+      ctx.translate(x, y);
+      ctx.rotate(Math.max(-0.3, Math.min(0.3, (targetY - y) / 120)));
+      ctx.fillStyle = '#ffffff';
+      ctx.strokeStyle = 'rgba(0,0,0,0.25)';
+      ctx.lineWidth = 1;
+      // body
+      ctx.beginPath(); ctx.ellipse(0, 0, 34, 7, 0, 0, Math.PI * 2); ctx.fill(); ctx.stroke();
+      // wing
+      ctx.beginPath(); ctx.moveTo(-4, 0); ctx.lineTo(-16, 22); ctx.lineTo(-6, 22); ctx.lineTo(10, 0); ctx.closePath(); ctx.fill(); ctx.stroke();
+      // tail
+      ctx.beginPath(); ctx.moveTo(-28, -2); ctx.lineTo(-36, -16); ctx.lineTo(-30, -16); ctx.lineTo(-20, -2); ctx.closePath(); ctx.fill(); ctx.stroke();
+      ctx.restore();
+
+      // contrail
+      ctx.strokeStyle = 'rgba(255,255,255,0.45)';
+      ctx.lineWidth = 3;
+      ctx.setLineDash([10, 8]);
+      ctx.beginPath(); ctx.moveTo(x - 40, y); ctx.lineTo(x - 180, y + 6); ctx.stroke();
+      ctx.setLineDash([]);
+    }
+
+    // ---------- CANVAS TEXT: styled title + tagline ----------
+    function drawText(t) {
+      ctx.textAlign = 'center';
+
+      // Title with gradient fill and shadow
+      const textGrad = ctx.createLinearGradient(W / 2 - 300, 0, W / 2 + 300, 0);
+      textGrad.addColorStop(0, t.text);
+      textGrad.addColorStop(0.5, '#ffd27a');
+      textGrad.addColorStop(1, t.text);
+      ctx.font = 'bold 60px Georgia, "Times New Roman", serif';
+      ctx.shadowColor = 'rgba(0,0,0,0.55)';
+      ctx.shadowBlur = 12;
+      ctx.shadowOffsetY = 4;
+      ctx.fillStyle = textGrad;
+      ctx.fillText('BROUGHTON ADVENTURES', W / 2, 300);
+
+      // Outline for readability
+      ctx.shadowColor = 'transparent';
+      ctx.lineWidth = 1.5;
+      ctx.strokeStyle = 'rgba(0,0,0,0.35)';
+      ctx.strokeText('BROUGHTON ADVENTURES', W / 2, 300);
+
+      // Tagline
+      ctx.font = 'italic 26px "Trebuchet MS", Arial, sans-serif';
+      ctx.fillStyle = t.text;
+      ctx.shadowColor = 'rgba(0,0,0,0.5)';
+      ctx.shadowBlur = 6;
+      ctx.fillText('Big Adventures. Little Cost.', W / 2, 345);
+      ctx.shadowColor = 'transparent';
+      ctx.shadowBlur = 0;
+      ctx.shadowOffsetY = 0;
+    }
+
+    // ---------- DRAW LOOP ----------
+    function render() {
+      const t = themes[mode];
+      ctx.clearRect(0, 0, W, H);
+      drawSky(t);
+      drawSun(t);
+      drawMountains(t.far, 260, [[120, 210], [300, 150], [450, 230], [620, 130], [800, 220], [930, 180]]);
+      drawSnow();
+      drawMountains(t.near, 330, [[90, 280], [220, 300], [380, 250], [520, 310], [700, 260], [880, 300]]);
+
+      // Ease the plane toward the mouse target
+      planeX += (targetX - planeX) * 0.06;
+      planeY += (targetY - planeY) * 0.06;
+      drawPlane(planeX, planeY);
+
+      drawText(t);
+      requestAnimationFrame(render);
+    }
+
+    // ---------- INTERACTIVITY (extra credit) ----------
+    // Plane follows the mouse / finger over the banner
+    function setTarget(clientX, clientY) {
+      const rect = canvas.getBoundingClientRect();
+      targetX = (clientX - rect.left) * (W / rect.width);
+      targetY = Math.min((clientY - rect.top) * (H / rect.height), 220);
+    }
+    canvas.addEventListener('mousemove', e => setTarget(e.clientX, e.clientY));
+    canvas.addEventListener('touchmove', e => { setTarget(e.touches[0].clientX, e.touches[0].clientY); }, { passive: true });
+
+    // Time-of-day buttons swap the canvas gradient theme
+    document.querySelectorAll('.chip').forEach(btn => {
+      btn.addEventListener('click', () => {
+        mode = btn.dataset.mode;
+        document.querySelectorAll('.chip').forEach(b => b.classList.toggle('active', b === btn));
+      });
+    });
+
+    render();
+  </script>
+</body>
+</html>
