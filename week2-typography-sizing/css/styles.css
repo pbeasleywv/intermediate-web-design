@@ -1,0 +1,449 @@
+/* =====================================================================
+   FITNESS BY TINA — Get to Know Your Trainer
+   styles.css
+
+   SIZING UNITS USED IN THIS FILE (see inline comments throughout):
+     PX   -> hairline borders, the photo's fixed frame, icon dimensions,
+             the button's border-radius, and the sticky header's height
+     EM   -> internal padding/gaps that should scale with a *local*
+             element's own font-size (buttons, offers-list rows, tags)
+     REM  -> the entire typographic scale, and section spacing, so
+             everything scales together from one root font-size
+     %    -> container widths, the image, and the two-column layout
+             of the hero, about, and faith sections
+   ===================================================================== */
+
+/* ---------------------------------------------------------------------
+   TYPOGRAPHY: font imports and custom property definitions
+   Heading font  -> "Fraunces"   (warm, editorial serif, used for h1-h3)
+   Body font     -> "Work Sans"  (clean grotesque, used for paragraphs,
+                                  labels, nav, and the offers list)
+   --------------------------------------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&display=swap');
+
+:root {
+  /* color tokens */
+  --ink: #201d18;
+  --forest: #2f3e33;
+  --forest-deep: #20301f;
+  --sage: #6c7959;
+  --sand: #e6e1d3;
+  --sand-light: #f4f1e8;
+  --gold: #b98b4e;
+
+  /* TYPOGRAPHY: type scale — REM units so the whole scale moves
+     together if the root size ever changes (e.g. user zoom / a11y) */
+  --fs-h1: 3.4rem;
+  --fs-h2: 2rem;
+  --fs-h3: 1.3rem;
+  --fs-body: 1.05rem;
+  --fs-small: 0.9rem;
+}
+
+/* ---------------------------------------------------------------------
+   RESET + BASE
+   --------------------------------------------------------------------- */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  /* root font-size stays at the browser default (16px) so 1rem = 16px
+     everywhere below — this is the anchor the REM scale is built on */
+  font-size: 100%;
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--sand-light);
+  /* TYPOGRAPHY: body copy uses the sans-serif, with generous
+     line-height (unitless) for long-form readability */
+  font-family: 'Work Sans', sans-serif;
+  font-size: var(--fs-body); /* REM — scales with root */
+  line-height: 1.65;
+}
+
+img {
+  display: block;
+  max-width: 100%; /* % — image never exceeds its parent's width */
+}
+
+/* ---------------------------------------------------------------------
+   LAYOUT CONTAINER
+   PERCENT is used for the container so the page breathes on wide
+   screens but still shrinks fluidly on narrow ones.
+   --------------------------------------------------------------------- */
+.wrap {
+  width: 90%;        /* % — fluid gutter on small/medium screens */
+  max-width: 68rem;  /* REM cap so lines don't run too wide on desktop */
+  margin: 0 auto;
+}
+
+/* ---------------------------------------------------------------------
+   HEADER / NAV
+   --------------------------------------------------------------------- */
+.site-header {
+  border-bottom: 1px solid rgba(32, 29, 24, 0.12); /* PX — hairline rule */
+  background: var(--sand-light);
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.site-header .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  min-height: 72px; /* PX — a fixed chrome height for the sticky bar */
+}
+
+.logo {
+  /* TYPOGRAPHY: brand mark set in the heading serif */
+  font-family: 'Fraunces', serif;
+  font-size: 1.4rem; /* REM */
+  font-weight: 600;
+  letter-spacing: 0.01em; /* EM — tiny spacing relative to this text's own size */
+  color: var(--forest-deep);
+  text-decoration: none;
+}
+
+.site-header nav {
+  display: flex;
+  gap: 1.75em; /* EM — nav spacing scales with the nav's own font-size */
+}
+
+.site-header nav a {
+  color: var(--ink);
+  text-decoration: none;
+  font-size: 0.95rem; /* REM */
+  font-weight: 500;
+  padding-bottom: 0.2em; /* EM */
+  border-bottom: 2px solid transparent; /* PX-style thickness kept in px value below */
+  border-bottom-width: 2px; /* PX — underline thickness */
+}
+
+.site-header nav a:hover,
+.site-header nav a:focus-visible {
+  border-bottom-color: var(--gold);
+}
+
+/* ---------------------------------------------------------------------
+   HERO
+   --------------------------------------------------------------------- */
+.hero .wrap {
+  display: flex;
+  align-items: center;
+  gap: 4%;              /* % — gap between the two hero columns */
+  padding: 4.5rem 0 3.5rem; /* REM — vertical rhythm tied to root scale */
+}
+
+.hero-copy {
+  width: 50%;  /* % — two-column split of the hero row */
+}
+
+.hero-art {
+  width: 46%;  /* % — the photo's column */
+}
+
+.hero-art img {
+  width: 100%;           /* % — fills its column */
+  max-width: 480px;       /* PX — hard ceiling so it never balloons on ultra-wide screens */
+  border-radius: 6px;     /* PX — small, restrained corner softening */
+  border: 1px solid rgba(32, 29, 24, 0.1); /* PX — hairline frame */
+  margin: 0 auto;
+}
+
+.eyebrow {
+  display: inline-block;
+  font-size: 0.85rem; /* REM */
+  color: var(--sage);
+  margin-bottom: 0.9em; /* EM */
+  font-weight: 500;
+}
+
+/* TYPOGRAPHY: h1 — the largest step in the scale, serif, tight
+   line-height so a multi-line headline reads as one shape */
+h1 {
+  font-family: 'Fraunces', serif;
+  font-weight: 500;
+  font-style: italic;
+  font-size: var(--fs-h1); /* REM */
+  line-height: 1.08;
+  margin: 0 0 0.6em; /* EM — spacing relative to this heading's own large size */
+  color: var(--forest-deep);
+  max-width: 12ch;
+}
+
+.hero-copy p {
+  font-size: 1.1rem; /* REM */
+  max-width: 42ch;
+  color: #3a352c;
+  margin: 0 0 1.6em; /* EM */
+}
+
+.btn {
+  display: inline-block;
+  font-family: 'Work Sans', sans-serif;
+  font-weight: 600;
+  font-size: 1rem; /* REM base for this component */
+  color: var(--sand-light);
+  background: var(--forest-deep);
+  text-decoration: none;
+  padding: 0.85em 1.6em; /* EM — padding scales with the button's own text size */
+  border-radius: 3px; /* PX — small, deliberate corner, not the generic pill/rounded-card look */
+  border: 1px solid var(--forest-deep); /* PX */
+}
+
+.btn:hover,
+.btn:focus-visible {
+  background: transparent;
+  color: var(--forest-deep);
+}
+
+/* ---------------------------------------------------------------------
+   SECTION SPACING (shared)
+   REM keeps every section's vertical rhythm locked to the root scale
+   --------------------------------------------------------------------- */
+section {
+  padding: 3.25rem 0; /* REM */
+}
+
+section h2 {
+  /* TYPOGRAPHY: h2 — second step of the scale, serif, upright (not
+     italic) to visually separate section titles from the hero line */
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: var(--fs-h2); /* REM */
+  line-height: 1.2;
+  color: var(--forest-deep);
+  margin: 0 0 0.5em; /* EM */
+  max-width: 20ch;
+}
+
+/* ---------------------------------------------------------------------
+   ABOUT — first styled section area
+   --------------------------------------------------------------------- */
+.about {
+  background: var(--sand);
+}
+
+.about .wrap {
+  display: flex;
+  gap: 6%; /* % */
+  align-items: flex-start;
+}
+
+.about h2 {
+  width: 34%; /* % — label column */
+}
+
+.about-text {
+  width: 60%; /* % — copy column */
+}
+
+.about-text p {
+  margin: 0 0 1.2em; /* EM */
+}
+
+.about-text p + p {
+  margin-top: 1em; /* EM */
+}
+
+/* ---------------------------------------------------------------------
+   APPROACH LIST — second styled section area
+   Presented as a plain, hairline-divided list rather than a card grid,
+   so it reads like a short set of principles instead of a product
+   shelf. Each row uses a PX hairline rule for separation.
+   --------------------------------------------------------------------- */
+.menu-section .wrap {
+  max-width: 46rem; /* REM — a narrower measure, comfortable line length */
+}
+
+.menu-list {
+  margin-top: 2rem; /* REM */
+  border-top: 1px solid rgba(32, 29, 24, 0.18); /* PX */
+}
+
+.menu-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 4%; /* % */
+  padding: 1.4em 0; /* EM — row padding scales with the row's own font-size */
+  border-bottom: 1px solid rgba(32, 29, 24, 0.18); /* PX */
+}
+
+.menu-row .name-col {
+  width: 100%; /* % — full row width; this list has no second column */
+}
+
+.menu-row h3 {
+  /* TYPOGRAPHY: h3 — third step, serif, used for individual item
+     titles within the offers list */
+  font-family: 'Fraunces', serif;
+  font-weight: 600;
+  font-size: var(--fs-h3); /* REM */
+  margin: 0 0 0.25em; /* EM */
+  color: var(--forest-deep);
+}
+
+.menu-row p {
+  margin: 0;
+  font-size: 0.95rem; /* REM */
+  color: #4a453b;
+}
+
+/* ---------------------------------------------------------------------
+   BENEFITS — dark band section
+   --------------------------------------------------------------------- */
+.benefits {
+  background: var(--forest-deep);
+  color: var(--sand-light);
+}
+
+.benefits h2 {
+  color: var(--sand-light);
+}
+
+.benefits .wrap {
+  display: flex;
+  gap: 6%; /* % */
+  align-items: flex-start;
+}
+
+.benefits-copy {
+  width: 44%; /* % */
+}
+
+.benefits-copy p {
+  color: #d8d4c4;
+  margin: 0;
+}
+
+.benefits-list {
+  width: 50%; /* % */
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.benefits-list li {
+  padding: 0.9em 0; /* EM */
+  border-bottom: 1px solid rgba(244, 241, 232, 0.16); /* PX */
+  font-size: 1rem; /* REM */
+}
+
+.benefits-list li:first-child {
+  padding-top: 0;
+}
+
+.benefits-list strong {
+  color: var(--gold);
+  font-weight: 600;
+}
+
+/* ---------------------------------------------------------------------
+   FOOTER
+   --------------------------------------------------------------------- */
+.site-footer {
+  background: var(--sand);
+  border-top: 1px solid rgba(32, 29, 24, 0.12); /* PX */
+}
+
+.site-footer .wrap {
+  padding: 2.5rem 0; /* REM */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1em; /* EM */
+}
+
+.site-footer p {
+  margin: 0;
+  font-size: 0.9rem; /* REM */
+  color: #4a453b;
+}
+
+.site-footer .logo {
+  font-size: 1.15rem; /* REM */
+}
+
+/* =====================================================================
+   RESPONSIVE / MOBILE (extra credit)
+   A media query reflows the two-column sections into a single column,
+   shrinks the type scale, and tightens section padding for small
+   screens. Percent-based widths are reset to 100% so columns stack.
+   ===================================================================== */
+@media (max-width: 40rem) { /* REM-based breakpoint: ~640px */
+
+  :root {
+    --fs-h1: 2.35rem;
+    --fs-h2: 1.5rem;
+    --fs-h3: 1.15rem;
+  }
+
+  .site-header .wrap {
+    flex-direction: column;    /* stack logo above nav instead of one crowded row */
+    align-items: flex-start;
+    min-height: auto;          /* let content set the header height on mobile */
+    padding: 0.85em 0;         /* EM */
+    gap: 0.6em;                /* EM */
+  }
+
+  .site-header nav {
+    flex-wrap: wrap;           /* let links wrap onto multiple lines instead of overflowing */
+    gap: 0.4em 0.9em;          /* EM — tighter row/column gaps once wrapped */
+    width: 100%;               /* % */
+  }
+
+  .site-header nav a {
+    font-size: 0.85rem; /* REM */
+  }
+
+  .hero .wrap {
+    flex-direction: column-reverse;
+    padding: 2.5rem 0 2rem; /* REM */
+  }
+
+  .hero-copy,
+  .hero-art,
+  .about h2,
+  .about-text,
+  .benefits-copy,
+  .benefits-list {
+    width: 100%; /* % — full-width once stacked */
+  }
+
+  .hero-art img {
+    max-width: 100%; /* % — let the photo use the full stacked width on mobile */
+  }
+
+  .hero-copy p {
+    max-width: none;
+  }
+
+  .about .wrap,
+  .benefits .wrap {
+    flex-direction: column;
+  }
+
+  .about h2 {
+    margin-bottom: 0.8em; /* EM */
+  }
+
+  .benefits-list {
+    margin-top: 1.5rem; /* REM */
+  }
+
+  section {
+    padding: 2.25rem 0; /* REM */
+  }
+
+  .site-footer .wrap {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
